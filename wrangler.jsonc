@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "google-class",
+  "compatibility_date": "2026-05-31",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "a-game-black-hole"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
